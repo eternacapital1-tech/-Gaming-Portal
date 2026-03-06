@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>EternaCapital.id - Futuristic Gaming Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <div class="loading-logo">EternaCapital.id</div>
+        <div class="loading-sub">Gaming Portal</div>
+    </div>
+
+    <!-- MAIN WEBSITE (hidden initially) -->
+    <div id="main-website" style="display: none;">
+        <!-- HEADER / NAVIGATION -->
+        <header>
+            <div class="logo">
+                <span class="neon-text">EternaCapital.id</span>
+                <span class="logo-sub">Gaming</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li class="active" data-page="home">Home</li>
+                    <li data-page="games">Games</li>
+                    <li data-page="leaderboard">Leaderboard</li>
+                    <li data-page="profile">Profile</li>
+                    <li data-page="about">About</li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">☰</div>
+        </header>
+
+        <!-- MAIN CONTENT AREA (pages will be shown here) -->
+        <main id="page-content">
+            <!-- HOME PAGE -->
+            <section id="home" class="page active">
+                <div class="hero">
+                    <h1 class="glitch" data-text="Welcome to EternaCapital">Welcome to EternaCapital</h1>
+                    <p class="hero-sub">The future of gaming is here. Play, compete, dominate.</p>
+                    <button class="cta-button" data-page="games">Explore Games</button>
+                </div>
+
+                <!-- QUICK STATS PANEL -->
+                <div class="stats-panel">
+                    <div class="stat-card">
+                        <span class="stat-value" id="total-players">12.5k</span>
+                        <span class="stat-label">Total Players</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value" id="games-today">3.4k</span>
+                        <span class="stat-label">Games Today</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value" id="top-score">9.8k</span>
+                        <span class="stat-label">Top Score</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value" id="active-users">532</span>
+                        <span class="stat-label">Active Now</span>
+                    </div>
+                </div>
+
+                <!-- FEATURED GAMES -->
+                <div class="section-title">
+                    <h2>Featured Games</h2>
+                    <span class="neon-line"></span>
+                </div>
+                <div class="games-grid" id="featured-games">
+                    <!-- JS will populate -->
+                </div>
+
+                <!-- TRENDING GAMES & TOP PLAYERS SIDE BY SIDE (responsive) -->
+                <div class="split-section">
+                    <div class="trending">
+                        <h3>Trending Now</h3>
+                        <div class="trending-list" id="trending-games">
+                            <!-- JS -->
+                        </div>
+                    </div>
+                    <div class="top-players">
+                        <h3>Top Players</h3>
+                        <div class="players-list" id="top-players-list">
+                            <!-- JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GAMES LIBRARY PAGE -->
+            <section id="games" class="page">
+                <div class="page-header">
+                    <h2>Game Library</h2>
+                    <div class="search-box">
+                        <input type="text" id="game-search" placeholder="Search games...">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="games-grid" id="games-grid">
+                    <!-- JS akan generate game cards -->
+                </div>
+            </section>
+
+            <!-- GAME PLAY FAKE PAGE (tidak ada di menu, muncul saat play) -->
+            <section id="game-play" class="page">
+                <div class="game-play-container">
+                    <button class="back-button" data-page="games">← Back to Games</button>
+                    <div id="game-play-content">
+                        <h2 id="game-title">Battle Arena</h2>
+                        <div class="game-screen">
+                            <div class="game-placeholder" id="game-placeholder">
+                                <div class="game-overlay">
+                                    <span>🎮 GAME MODE</span>
+                                    <p>Fake game interface - under construction</p>
+                                    <div class="game-controls">
+                                        <button class="neon-button">START</button>
+                                        <button class="neon-button">OPTIONS</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LEADERBOARD PAGE -->
+            <section id="leaderboard" class="page">
+                <h2>Global Leaderboard</h2>
+                <div class="leaderboard-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Player</th>
+                                <th>Score</th>
+                                <th>Level</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboard-body">
+                            <!-- JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- PROFILE PAGE -->
+            <section id="profile" class="page">
+                <div class="profile-card">
+                    <div class="profile-avatar">
+                        <span id="profile-avatar">👾</span>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profile-username">EternalPlayer</h2>
+                        <div class="level-container">
+                            <span class="level-label">Level <span id="profile-level">42</span></span>
+                            <div class="xp-bar">
+                                <div class="xp-progress" id="profile-xp" style="width: 75%;"></div>
+                            </div>
+                            <span class="xp-text">75% to next level</span>
+                        </div>
+                        <div class="profile-stats">
+                            <div class="profile-stat">
+                                <span class="stat-value" id="profile-total-score">12,500</span>
+                                <span class="stat-label">Total Score</span>
+                            </div>
+                            <div class="profile-stat">
+                                <span class="stat-value" id="profile-games-played">128</span>
+                                <span class="stat-label">Games Played</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Statistik tambahan -->
+                <div class="profile-achievements">
+                    <h3>Recent Achievements</h3>
+                    <div class="achievement-list">
+                        <div class="achievement">🏆 First Blood</div>
+                        <div class="achievement">🔥 10 Kill Streak</div>
+                        <div class="achievement">🚀 Level Up</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT PAGE -->
+            <section id="about" class="page">
+                <h2>About EternaCapital.id</h2>
+                <p>EternaCapital is a futuristic gaming portal built for the next generation of players. We provide cutting-edge game library, real-time leaderboards, and player profiles with stunning cyberpunk design.</p>
+                <p>Our mission: to create an immersive gaming experience that feels like the future, today.</p>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <span class="about-icon">🎮</span>
+                        <h4>100+ Games</h4>
+                    </div>
+                    <div class="about-card">
+                        <span class="about-icon">🏆</span>
+                        <h4>Global Ranks</h4>
+                    </div>
+                    <div class="about-card">
+                        <span class="about-icon">⚡</span>
+                        <h4>Live Stats</h4>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER (optional) -->
+        <footer>
+            <p>© 2025 EternaCapital.id - Futuristic Gaming Portal</p>
+        </footer>
+    </div>
+
+    <!-- NOTIFICATION SYSTEM -->
+    <div id="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
